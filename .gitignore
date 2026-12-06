@@ -23,3 +23,7 @@ mono_crash.*.json
 *.exe
 # Uncomment if your project does not version PCK files as runtime dependencies.
 # *.pck
+
+# Versión previa: respaldos locales que no van en el repo
+Juego previo/*.zip
+Juego previo/windows_build/
