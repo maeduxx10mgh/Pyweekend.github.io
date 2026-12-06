@@ -1,0 +1,16 @@
+PYWEEKEND - Version para Windows (copia de respaldo)
+
+COMO JUGAR
+1. Descomprime el .zip.
+2. Haz doble clic en Pyweekend.exe.
+
+CONTROLES
+- W A S D: mover
+- E: interactuar
+- 1 / 2: elegir accion en combate
+- En combate animado: flechas + Enter, o el raton
+
+AVISO DE WINDOWS
+Windows puede mostrar "Windows protegio su PC" (SmartScreen) porque el
+programa no esta firmado. Pulsa "Mas informacion" y luego
+"Ejecutar de todas formas".
